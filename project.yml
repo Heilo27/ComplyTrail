@@ -1,0 +1,105 @@
+name: ComplyTrail
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+configs:
+  Debug: debug
+  Release: release
+fileGroups:
+  - src
+  - tests
+  - docs
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - README.md
+settings:
+  base:
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    SWIFT_VERSION: "5.10"
+targets:
+  ComplyTrail:
+    type: tool
+    platform: macOS
+    sources:
+      - path: XcodeRunner
+    preBuildScripts:
+      - name: Install Dependencies (if needed)
+        inputFiles:
+          - $(SRCROOT)/package.json
+          - $(SRCROOT)/package-lock.json
+        outputFiles:
+          - $(SRCROOT)/node_modules/.complytrail-deps.stamp
+        script: |
+          set -euo pipefail
+          cd "$SRCROOT"
+
+          if ! command -v npm >/dev/null 2>&1; then
+            export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+          fi
+
+          if ! command -v npm >/dev/null 2>&1; then
+            echo "error: npm is required to build ComplyTrail. Install Node.js first."
+            exit 1
+          fi
+
+          STAMP="$SRCROOT/node_modules/.complytrail-deps.stamp"
+          if [ ! -d "$SRCROOT/node_modules" ] || [ ! -f "$STAMP" ] || [ "$SRCROOT/package-lock.json" -nt "$STAMP" ] || [ "$SRCROOT/package.json" -nt "$STAMP" ]; then
+            npm ci
+            mkdir -p "$SRCROOT/node_modules"
+            touch "$STAMP"
+          fi
+      - name: Build TypeScript
+        inputFiles:
+          - $(SRCROOT)/tsconfig.json
+          - $(SRCROOT)/package.json
+          - $(SRCROOT)/package-lock.json
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/complytrail-typescript-build.stamp
+        script: |
+          set -euo pipefail
+          cd "$SRCROOT"
+
+          if ! command -v npm >/dev/null 2>&1; then
+            export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+          fi
+
+          if ! command -v npm >/dev/null 2>&1; then
+            echo "error: npm is required to build ComplyTrail. Install Node.js first."
+            exit 1
+          fi
+
+          npm run build
+          touch "$DERIVED_FILE_DIR/complytrail-typescript-build.stamp"
+
+  ComplyTrailTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: XcodeRunnerTests
+    dependencies:
+      - target: ComplyTrail
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+schemes:
+  ComplyTrail:
+    build:
+      targets:
+        ComplyTrail: all
+        ComplyTrailTests: [test]
+    run:
+      config: Debug
+      environmentVariables:
+        COMPLYTRAIL_PROJECT_ROOT: $(SRCROOT)
+      commandLineArguments:
+        build: true
+    test:
+      config: Debug
+      environmentVariables:
+        COMPLYTRAIL_PROJECT_ROOT: $(SRCROOT)
+      targets:
+        - ComplyTrailTests
+    archive:
+      config: Release
