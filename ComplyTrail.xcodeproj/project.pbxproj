@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5E2ECDE8F675DCA9848EAD79 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57509F262C2640D01F58244D /* main.swift */; };
+		9C5BE1A6F2AC12CC20678DBB /* NpmVitestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13F125235F8808EAEAEB37C /* NpmVitestTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C827843FEE6DD7F20078BF04 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24F36DCF6D20C62205CFCBC7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FD9F13C88B1DA3E712966D63;
+			remoteInfo = ComplyTrail;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00B7AADD65DF9CC2EFDC1246 /* audit-packet.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "audit-packet.ts"; sourceTree = "<group>"; };
+		02D802C82FE572CD90B62898 /* api.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = api.ts; sourceTree = "<group>"; };
+		19934850D1AA8C1F174AC990 /* tsconfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tsconfig.json; sourceTree = "<group>"; };
+		26D8E32A6C503244CAB136A1 /* complytrail.spec.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = complytrail.spec.ts; sourceTree = "<group>"; };
+		379FB51AEE380C87DCE8DAEF /* IMPLEMENTATION-NOTES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "IMPLEMENTATION-NOTES.md"; sourceTree = "<group>"; };
+		57509F262C2640D01F58244D /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		63BAE4A2CC53B6E5C1085408 /* types.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = types.ts; sourceTree = "<group>"; };
+		6AE21792C1D06991B4F7F524 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7B09E44F44AE4A39B46F9818 /* requirement-wizard.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "requirement-wizard.ts"; sourceTree = "<group>"; };
+		804EA73FCF36787471F96B4F /* ComplyTrailTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ComplyTrailTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85F879629F53D7BE0B26B4D9 /* audit-log.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "audit-log.ts"; sourceTree = "<group>"; };
+		A2771350494C6E0A1C0A5967 /* ComplyTrail */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = ComplyTrail; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2D86C7CA57D7FEB98CF8A36 /* evidence-collector.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "evidence-collector.ts"; sourceTree = "<group>"; };
+		BE69551D32AFAA20994143E3 /* package-lock.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "package-lock.json"; sourceTree = "<group>"; };
+		C560F185FEB7AFE6028DEE37 /* telemetry.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = telemetry.ts; sourceTree = "<group>"; };
+		CDE2CE3EBC12534004FD903D /* package.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = package.json; sourceTree = "<group>"; };
+		D0C4023DA1F3E6125B4E4C79 /* deadline-board.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "deadline-board.ts"; sourceTree = "<group>"; };
+		E13F125235F8808EAEAEB37C /* NpmVitestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NpmVitestTests.swift; sourceTree = "<group>"; };
+		EC14ADF96DF47DC27B6C60A9 /* requirement-mapper.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = "requirement-mapper.ts"; sourceTree = "<group>"; };
+		F55720054494BDAC94C975FC /* index.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.ts; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0816913EBE3C60016468568D /* services */ = {
+			isa = PBXGroup;
+			children = (
+				85F879629F53D7BE0B26B4D9 /* audit-log.ts */,
+				00B7AADD65DF9CC2EFDC1246 /* audit-packet.ts */,
+				D0C4023DA1F3E6125B4E4C79 /* deadline-board.ts */,
+				B2D86C7CA57D7FEB98CF8A36 /* evidence-collector.ts */,
+				EC14ADF96DF47DC27B6C60A9 /* requirement-mapper.ts */,
+				7B09E44F44AE4A39B46F9818 /* requirement-wizard.ts */,
+				C560F185FEB7AFE6028DEE37 /* telemetry.ts */,
+			);
+			path = services;
+			sourceTree = "<group>";
+		};
+		2A968BC1BA6899DB62341BFE /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				26D8E32A6C503244CAB136A1 /* complytrail.spec.ts */,
+			);
+			path = tests;
+			sourceTree = "<group>";
+		};
+		4086F52DE184B59C1E8F2512 /* XcodeRunnerTests */ = {
+			isa = PBXGroup;
+			children = (
+				E13F125235F8808EAEAEB37C /* NpmVitestTests.swift */,
+			);
+			path = XcodeRunnerTests;
+			sourceTree = "<group>";
+		};
+		4268DF6AE80195385E81D295 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				02D802C82FE572CD90B62898 /* api.ts */,
+				F55720054494BDAC94C975FC /* index.ts */,
+				A3D105990443DD4E8EA00C4E /* domain */,
+				0816913EBE3C60016468568D /* services */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		5A8A30A5EE558D1EAD91D7A8 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				379FB51AEE380C87DCE8DAEF /* IMPLEMENTATION-NOTES.md */,
+			);
+			path = docs;
+			sourceTree = "<group>";
+		};
+		63D916790346E27A0ED706DD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2771350494C6E0A1C0A5967 /* ComplyTrail */,
+				804EA73FCF36787471F96B4F /* ComplyTrailTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96283299B2197A83EE91CFF7 = {
+			isa = PBXGroup;
+			children = (
+				BE69551D32AFAA20994143E3 /* package-lock.json */,
+				CDE2CE3EBC12534004FD903D /* package.json */,
+				6AE21792C1D06991B4F7F524 /* README.md */,
+				19934850D1AA8C1F174AC990 /* tsconfig.json */,
+				5A8A30A5EE558D1EAD91D7A8 /* docs */,
+				4268DF6AE80195385E81D295 /* src */,
+				2A968BC1BA6899DB62341BFE /* tests */,
+				B33AA7F7B2CCA82241FB4504 /* XcodeRunner */,
+				4086F52DE184B59C1E8F2512 /* XcodeRunnerTests */,
+				63D916790346E27A0ED706DD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A3D105990443DD4E8EA00C4E /* domain */ = {
+			isa = PBXGroup;
+			children = (
+				63BAE4A2CC53B6E5C1085408 /* types.ts */,
+			);
+			path = domain;
+			sourceTree = "<group>";
+		};
+		B33AA7F7B2CCA82241FB4504 /* XcodeRunner */ = {
+			isa = PBXGroup;
+			children = (
+				57509F262C2640D01F58244D /* main.swift */,
+			);
+			path = XcodeRunner;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B70E638F8ABB06B1D68F999 /* ComplyTrailTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DD57FA10046C9DB0475B2E6 /* Build configuration list for PBXNativeTarget "ComplyTrailTests" */;
+			buildPhases = (
+				90212DBEC0003FBF5C6D465B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81FE76884B5EFF044565A213 /* PBXTargetDependency */,
+			);
+			name = ComplyTrailTests;
+			packageProductDependencies = (
+			);
+			productName = ComplyTrailTests;
+			productReference = 804EA73FCF36787471F96B4F /* ComplyTrailTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FD9F13C88B1DA3E712966D63 /* ComplyTrail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2305254A5B271031D398BF98 /* Build configuration list for PBXNativeTarget "ComplyTrail" */;
+			buildPhases = (
+				F9F3BF86E46F6AE482AA34E9 /* Install Dependencies (if needed) */,
+				7B0F4F67D6AAC64427974793 /* Build TypeScript */,
+				E20E6F85861E1B7E0D768E1A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ComplyTrail;
+			packageProductDependencies = (
+			);
+			productName = ComplyTrail;
+			productReference = A2771350494C6E0A1C0A5967 /* ComplyTrail */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24F36DCF6D20C62205CFCBC7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 4BCDBA8868AE12009C04E01C /* Build configuration list for PBXProject "ComplyTrail" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 96283299B2197A83EE91CFF7;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD9F13C88B1DA3E712966D63 /* ComplyTrail */,
+				1B70E638F8ABB06B1D68F999 /* ComplyTrailTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7B0F4F67D6AAC64427974793 /* Build TypeScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/tsconfig.json",
+				"$(SRCROOT)/package.json",
+				"$(SRCROOT)/package-lock.json",
+			);
+			name = "Build TypeScript";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/complytrail-typescript-build.stamp",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\ncd \"$SRCROOT\"\n\nif ! command -v npm >/dev/null 2>&1; then\n  export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\"\nfi\n\nif ! command -v npm >/dev/null 2>&1; then\n  echo \"error: npm is required to build ComplyTrail. Install Node.js first.\"\n  exit 1\nfi\n\nnpm run build\ntouch \"$DERIVED_FILE_DIR/complytrail-typescript-build.stamp\"\n";
+		};
+		F9F3BF86E46F6AE482AA34E9 /* Install Dependencies (if needed) */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/package.json",
+				"$(SRCROOT)/package-lock.json",
+			);
+			name = "Install Dependencies (if needed)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/node_modules/.complytrail-deps.stamp",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\ncd \"$SRCROOT\"\n\nif ! command -v npm >/dev/null 2>&1; then\n  export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\"\nfi\n\nif ! command -v npm >/dev/null 2>&1; then\n  echo \"error: npm is required to build ComplyTrail. Install Node.js first.\"\n  exit 1\nfi\n\nSTAMP=\"$SRCROOT/node_modules/.complytrail-deps.stamp\"\nif [ ! -d \"$SRCROOT/node_modules\" ] || [ ! -f \"$STAMP\" ] || [ \"$SRCROOT/package-lock.json\" -nt \"$STAMP\" ] || [ \"$SRCROOT/package.json\" -nt \"$STAMP\" ]; then\n  npm ci\n  mkdir -p \"$SRCROOT/node_modules\"\n  touch \"$STAMP\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		90212DBEC0003FBF5C6D465B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5BE1A6F2AC12CC20678DBB /* NpmVitestTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E20E6F85861E1B7E0D768E1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E2ECDE8F675DCA9848EAD79 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		81FE76884B5EFF044565A213 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FD9F13C88B1DA3E712966D63 /* ComplyTrail */;
+			targetProxy = C827843FEE6DD7F20078BF04 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05F839C4A134652376A6D83C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7B126DC94B4C59B9F4975D34 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		8507C680D86F842A7F1E4EB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F2CCD6CBDFA66E58290C3944 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		F6853D76A0C37C04A155D397 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F982F6FAD3213610BB1F6832 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2305254A5B271031D398BF98 /* Build configuration list for PBXNativeTarget "ComplyTrail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F982F6FAD3213610BB1F6832 /* Debug */,
+				05F839C4A134652376A6D83C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4BCDBA8868AE12009C04E01C /* Build configuration list for PBXProject "ComplyTrail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B126DC94B4C59B9F4975D34 /* Debug */,
+				F2CCD6CBDFA66E58290C3944 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5DD57FA10046C9DB0475B2E6 /* Build configuration list for PBXNativeTarget "ComplyTrailTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6853D76A0C37C04A155D397 /* Debug */,
+				8507C680D86F842A7F1E4EB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 24F36DCF6D20C62205CFCBC7 /* Project object */;
+}
